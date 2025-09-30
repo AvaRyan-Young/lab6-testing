@@ -137,3 +137,4 @@ class RecognizerResult(PIIEntity):
 
         # otherwise the intersection is min(end) - max(start)
         return min(self.end, other.end) - max(self.start, other.start)
+    
